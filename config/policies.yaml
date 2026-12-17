@@ -1,0 +1,26 @@
+version: 1
+defaults:
+  deny_unknown_tools: true
+  require_project_scope: true
+  stop_on_budget_exhaustion: true
+  max_task_retries: 2
+risk_levels:
+  L0:
+    description: read, search, summarize
+    autonomous: true
+  L1:
+    description: isolated edits, branch creation, tests
+    autonomous: true
+  L2:
+    description: create pull requests and update project documentation
+    autonomous: true
+    audit_required: true
+  L3:
+    description: merge protected branches, publish releases, production deployment
+    autonomous: false
+    approval_required: true
+  L4:
+    description: fund transfers, destructive deletion, secret disclosure, permission changes
+    autonomous: false
+    approval_required: true
+    agent_access: denied
