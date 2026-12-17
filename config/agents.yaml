@@ -1,0 +1,30 @@
+version: 1
+agents:
+  - id: ORC-001
+    name: Chief Orchestrator
+    role: orchestrator
+    capabilities: [task_planning, dispatch, monitoring, synthesis]
+    model_profile: reasoning
+    max_concurrency: 2
+    enabled: true
+  - id: RES-001
+    name: Research Agent
+    role: researcher
+    capabilities: [web_research, evidence_synthesis, data_source_review]
+    model_profile: research
+    max_concurrency: 2
+    enabled: true
+  - id: DEV-001
+    name: Developer Agent
+    role: developer
+    capabilities: [python, testing, refactoring]
+    model_profile: coding
+    max_concurrency: 1
+    enabled: true
+  - id: QA-001
+    name: Quality and Security Auditor
+    role: auditor
+    capabilities: [testing, code_review, security_review]
+    model_profile: review
+    max_concurrency: 1
+    enabled: true
